@@ -591,3 +591,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .motif-promise-bar i{font-style:normal;color:#c8aa65;font-size:11px}
 @media(max-width:1000px){.motif-header-main{grid-template-columns:auto 1fr auto;gap:18px}.motif-header .brand{grid-column:2;justify-self:center}.motif-header .mobile-toggle{grid-column:1;grid-row:1;display:block}.motif-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fffdf8;padding:20px 25px;border-top:1px solid #e7e1d4;box-shadow:0 15px 25px rgba(0,0,0,.08);flex-direction:column;align-items:flex-start;gap:18px}.motif-nav.open{display:flex}.motif-actions{grid-column:3}.motif-storefront-grid{gap:30px}.motif-storefront-visual{height:420px}}
 @media(max-width:650px){.motif-announcement{justify-content:center;gap:8px;font-size:7px;padding:7px 10px}.motif-announcement span:nth-child(2),.motif-announcement a{display:none}.motif-header-main{min-height:70px;padding-left:15px;padding-right:15px}.motif-header .brand img{height:43px}.motif-header .brand-copy small{font-size:6px}.motif-actions .header-cta{display:none}.motif-category-bar .wrap{justify-content:flex-start;padding:0 15px;gap:23px}.motif-storefront-hero{padding:28px 0 32px}.motif-storefront-grid{grid-template-columns:1fr;gap:25px}.motif-storefront-copy{padding:12px 0 0}.motif-storefront-copy h1{font-size:48px;margin:17px 0}.motif-storefront-copy>p{font-size:12px}.motif-hero-foot{margin-top:30px}.motif-storefront-visual{height:360px}.motif-visual-caption{padding:24px}.motif-promise-bar .wrap{justify-content:center;padding:13px 15px;gap:9px 13px}.motif-promise-bar span{font-size:7px}.motif-promise-bar i{font-size:8px}}
+
+
+.motif-shop-links{background:#fffdf8;padding:0 0 48px}
+.motif-shop-link-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #e9e3d6}
+.motif-shop-link-grid a{min-height:116px;padding:22px 20px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;text-decoration:none;color:#173e30;border-right:1px solid #e9e3d6;position:relative;transition:background .25s,transform .25s}
+.motif-shop-link-grid a:last-child{border-right:0}
+.motif-shop-link-grid a:hover{background:#f5f0e4;transform:translateY(-3px)}
+.motif-shop-link-grid a>span{font-size:8px;letter-spacing:1.4px;color:#a48649}
+.motif-shop-link-grid b{font:500 17px 'Playfair Display',serif;letter-spacing:.3px}
+.motif-shop-link-grid small{font-size:7px;letter-spacing:1.15px;color:#778176}
+.motif-shop-link-grid svg{position:absolute;right:16px;top:18px;color:#a48649}
+@media(max-width:700px){.motif-shop-link-grid{grid-template-columns:repeat(2,1fr)}.motif-shop-link-grid a:nth-child(2){border-right:0}.motif-shop-link-grid a:nth-child(-n+2){border-bottom:1px solid #e9e3d6}.motif-shop-link-grid a{min-height:105px;padding:16px}}
