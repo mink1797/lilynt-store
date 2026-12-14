@@ -518,3 +518,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .lifestyle-utilisation>div{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:11px 0;border-top:1px solid #eeede7;font-size:11px;line-height:1.7}
 .lifestyle-utilisation b{color:#174b35}.lifestyle-utilisation span{color:#6b7970}
 @media(max-width:600px){.lifestyle-utilisation{padding:18px}.lifestyle-utilisation>div{grid-template-columns:1fr;gap:3px}}
+
+/* LILYNT Lifestyle — premium emerald and gold visual system */
+.announcement{background:#092b1e;color:#e6d8b5}.announcement span{color:#d9c38a}
+.site-header{border-bottom:1px solid rgba(184,149,75,.35)}
+.header-cta,.vl-button{background:linear-gradient(120deg,#b18b42,#d2b66e)!important;color:#102f22!important;border:1px solid #c5a45b!important}
+.main-nav a.active,.main-nav a:hover{color:#b18b42}.mega-panel{border-top:1px solid #b8954b}.mega-grid a:hover{color:#a17a30}
+.footer{background:#092b1e;border-top:3px solid #b8954b}.footer h4{color:#d9c38a}.footer a:hover{color:#e0c27b}
+.lifestyle-page{background:#fbfaf5;color:#123d2b}.lifestyle-hero{background:radial-gradient(circle at 85% 15%,rgba(190,158,91,.16),transparent 35%),linear-gradient(120deg,#f6f2e7,#fffdf7)}
+.lifestyle-hero-art{background:linear-gradient(145deg,#1c563b,#092b1e);box-shadow:0 24px 60px rgba(9,43,30,.18)}
+.lifestyle-art-panel{border-color:#d3b66f}.lifestyle-art-panel small{color:#e2ca8c}
+.lifestyle-home-callout,.lifestyle-categories,.lifestyle-preparation{background:#f1eee4}
+.lifestyle-funding-strip{background:linear-gradient(110deg,#0b3323,#1d563b);border:1px solid #b8954b}
+.lifestyle-category{border-color:#d9c99f;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.lifestyle-category:hover{transform:translateY(-7px);box-shadow:0 16px 35px rgba(17,57,40,.11);border-color:#b8954b}
+.lifestyle-category>span,.lifestyle-quarter-grid b,.lifestyle-prep-list>p>b{color:#a27b32}
+.lifestyle-year{border-color:#d9c99f}.lifestyle-year-funding{background:#f1eee4;border:1px solid #d9c99f}
+.lifestyle-year-funding strong{color:#174b35}.lifestyle-quarter-grid p{background:#f6f3ea;border:1px solid #ebe3d0}
+.lifestyle-year-filter{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.lifestyle-year-filter button{border:1px solid #c9b47e;background:#fffdf7;color:#174b35;padding:9px 15px;border-radius:3px;font-size:11px;cursor:pointer;transition:all .2s}
+.lifestyle-year-filter button.selected,.lifestyle-year-filter button:hover{background:#174b35;border-color:#174b35;color:#f0d99e}
+.lifestyle-digital{background:#0d3525;color:#f8f4e9;padding:92px 0;border-top:1px solid #b8954b;border-bottom:1px solid #b8954b}
+.lifestyle-digital .lifestyle-section-heading h2{color:#fff}.lifestyle-digital .lifestyle-section-heading h2 em{color:#d9bc78}
+.lifestyle-digital .lifestyle-section-heading>p{color:#d0d9cf}
+.lifestyle-digital-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.lifestyle-digital-grid article{padding:25px 21px;min-height:220px;background:rgba(255,255,255,.045);border:1px solid rgba(217,195,138,.38);transition:transform .3s,background .3s}
+.lifestyle-digital-grid article:hover{transform:translateY(-6px);background:rgba(217,195,138,.1)}
+.lifestyle-digital-grid article>span{font-size:9px;letter-spacing:1.5px;color:#d9bc78}
+.lifestyle-digital-grid h3{font:500 21px 'Playfair Display',serif;color:#fff;margin:25px 0 12px}
+.lifestyle-digital-grid p{font-size:11px;line-height:1.9;color:#d0d9cf}
+.lifestyle-tech-note{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px 20px;background:rgba(217,195,138,.1);border-left:2px solid #c5a45b;color:#e6d8b5}
+.lifestyle-tech-note svg{flex:0 0 auto;color:#d9bc78;margin-top:2px}.lifestyle-tech-note p{font-size:11px;line-height:1.9;margin:0}
+.lifestyle-final-cta{background:linear-gradient(110deg,#0a2d20,#174b35);border-top:2px solid #b8954b}
+@media(max-width:850px){.lifestyle-digital-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.lifestyle-digital{padding:65px 0}.lifestyle-digital-grid{grid-template-columns:1fr}.lifestyle-digital-grid article{min-height:0}.lifestyle-year-filter button{flex:1}}
