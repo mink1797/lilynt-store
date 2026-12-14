@@ -603,3 +603,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .motif-shop-link-grid small{font-size:7px;letter-spacing:1.15px;color:#778176}
 .motif-shop-link-grid svg{position:absolute;right:16px;top:18px;color:#a48649}
 @media(max-width:700px){.motif-shop-link-grid{grid-template-columns:repeat(2,1fr)}.motif-shop-link-grid a:nth-child(2){border-right:0}.motif-shop-link-grid a:nth-child(-n+2){border-bottom:1px solid #e9e3d6}.motif-shop-link-grid a{min-height:105px;padding:16px}}
+
+/* Official LILYNT emblem supplied by the brand owner */
+.motif-header .brand{min-width:150px;gap:0}
+.motif-header .brand img{width:116px;height:82px;object-fit:contain;mix-blend-mode:normal}
+.motif-header .brand-copy{display:none}
+.footer-brand .brand img{width:138px;height:138px;object-fit:contain;mix-blend-mode:normal;background:transparent}
+.footer-brand .brand-copy{display:none}
+@media(max-width:650px){.motif-header .brand img{width:94px;height:68px}.footer-brand .brand img{width:112px;height:112px}}
