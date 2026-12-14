@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Menu, X, Search, ChevronDown, Leaf, Sprout, Droplets, Factory, Shirt, Store, Hotel, Utensils, CalendarDays, Trees, BriefcaseBusiness, Mail, MapPin, Globe2, ShieldCheck, Sparkles } from 'lucide-react';
 
-const logo = '/Elegant%20Gold%20Lily%20Monogram%20Logo.png';
+const logo = 'https://d2ol7oe51mr4n9.cloudfront.net/user_3JIcC5CnLAHfKKQfQbdwGi7KkRH/9bff0b11-848e-4a38-b108-8299eca626af.webp';
 const divisions = [
 {slug:'fashion',title:'LILYNT Clothing',eyebrow:'CLOTHING FOR EVERY GENERATION',tagline:'Everyday style. Thoughtfully selected.',desc:'Women’s, girls’ and kids’ ethnic and western clothing, selected for quality, comfort and style.',image:'photo-1483985988355-763728e1935b',icon:Shirt,items:['Women’s ethnic wear','Women’s western wear','Girls’ clothing','Kids’ clothing'],cta:'Clothing enquiries'}
 ];
