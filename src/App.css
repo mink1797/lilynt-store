@@ -476,3 +476,39 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 
 .appointment-card .appointment-consent{display:flex;flex-direction:row;align-items:flex-start;gap:10px;font-size:10px;line-height:1.7;font-weight:400;color:#66756b}
 .appointment-card .appointment-consent input{width:15px;height:15px;flex:0 0 15px;margin:1px 0 0;accent-color:#174b35}
+
+/* LILYNT Lifestyle brand and five-year roadmap */
+.lifestyle-home-callout{background:#f1f0e9;padding:64px 0}.lifestyle-home-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}
+.lifestyle-home-inner h2{font:500 clamp(30px,4vw,46px)/1.15 'Playfair Display',serif;color:#173e30;margin:12px 0}.lifestyle-home-inner h2 em,.lifestyle-intro h2 em,.lifestyle-section-heading h2 em,.lifestyle-prep-grid h2 em,.lifestyle-principles h2 em{color:#a48649;font-weight:500}
+.lifestyle-home-inner p{max-width:650px;font-size:13px;line-height:1.9;color:#6b7970;margin:0}.lifestyle-page{background:#fbfaf6;color:#173e30}
+.lifestyle-hero{background:#f2f0e8;padding:85px 0}.lifestyle-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}
+.lifestyle-hero h1{font:500 clamp(48px,6vw,76px)/1.05 'Playfair Display',serif;letter-spacing:-2px;margin:22px 0;color:#173e30}.lifestyle-hero h1 em{color:#a48649;font-weight:500}
+.lifestyle-hero-grid>div:first-child>p{max-width:590px;color:#69766e;font-size:14px;line-height:2}.lifestyle-channels{font-size:9px!important;letter-spacing:1.5px;color:#9a7b3e!important;font-weight:700;margin-top:15px}
+.lifestyle-hero-art{min-height:390px;background:linear-gradient(135deg,#1a4b36,#0e3023);display:flex;align-items:center;justify-content:center;position:relative;padding:30px;outline:1px solid #b69a5c;outline-offset:-12px}
+.lifestyle-art-panel{width:78%;height:270px;border:1px solid #cbb477;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f5edda;gap:8px}
+.lifestyle-art-panel span{font:italic 28px 'Playfair Display',serif;letter-spacing:4px}.lifestyle-art-panel strong{font:500 clamp(27px,4vw,43px) 'Playfair Display',serif;letter-spacing:5px}.lifestyle-art-panel small{font-size:8px;letter-spacing:2px;color:#d8c28a}
+.lifestyle-intro{display:grid;grid-template-columns:.55fr 2fr;gap:45px;padding-top:95px;padding-bottom:100px}.lifestyle-intro>.vl-eyebrow{padding-top:10px}
+.lifestyle-intro h2,.lifestyle-section-heading h2,.lifestyle-prep-grid h2,.lifestyle-principles h2{font:500 clamp(38px,4.6vw,56px)/1.12 'Playfair Display',serif;letter-spacing:-1px;margin:0;color:#173e30}
+.lifestyle-intro p{max-width:780px;font-size:13px;line-height:2;color:#6b7970;margin:22px 0 0}
+.lifestyle-categories{background:#f1f0e9;padding:90px 0}.lifestyle-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:50px;margin-bottom:42px}
+.lifestyle-section-heading h2{margin-top:13px}.lifestyle-section-heading>p{max-width:390px;font-size:13px;line-height:1.9;color:#6b7970;margin:0 0 5px}
+.lifestyle-category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.lifestyle-category{background:#fbfaf6;border:1px solid #e3e1d7;padding:28px 25px;min-height:185px}
+.lifestyle-category>span{font:italic 17px 'Playfair Display',serif;color:#a48649}.lifestyle-category h3{font:500 21px 'Playfair Display',serif;color:#173e30;margin:17px 0 9px}.lifestyle-category p{font-size:12px;line-height:1.8;color:#6b7970}
+.lifestyle-roadmap{padding-top:100px;padding-bottom:100px}.lifestyle-funding-strip{display:grid;grid-template-columns:repeat(3,1fr);background:#174b35;color:#fff;margin:0 0 30px}
+.lifestyle-funding-strip>div{padding:24px 26px;border-right:1px solid rgba(255,255,255,.18);display:flex;flex-direction:column;gap:8px}.lifestyle-funding-strip small,.lifestyle-year-funding small{font-size:9px;letter-spacing:1.1px;text-transform:uppercase;color:#d8c28a}
+.lifestyle-funding-strip strong{font:500 26px 'Playfair Display',serif}.lifestyle-funding-strip span{font-size:10px;color:#d1ddd4}
+.lifestyle-year{border-top:1px solid #dcded4;padding:28px 0}.lifestyle-year-top{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}
+.lifestyle-year-top h3{font:500 24px 'Playfair Display',serif;margin:8px 0;color:#173e30}.lifestyle-year-top p{font-size:12px;line-height:1.8;color:#6b7970;margin:0;max-width:680px}
+.lifestyle-year-funding{min-width:155px;background:#f1f0e9;padding:14px 17px;display:flex;flex-direction:column;gap:6px}.lifestyle-year-funding strong{font:500 20px 'Playfair Display',serif;color:#174b35}
+.lifestyle-quarter-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}.lifestyle-quarter-grid p{margin:0;background:#f7f6f0;padding:15px 17px;font-size:11px;line-height:1.8;color:#68766d}
+.lifestyle-quarter-grid b{display:block;color:#a48649;font-size:9px;letter-spacing:1.3px;margin-bottom:5px}
+.lifestyle-preparation{background:#f1f0e9;padding:90px 0}.lifestyle-prep-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px}
+.lifestyle-prep-grid>div:first-child>p{font-size:13px;line-height:1.9;color:#6b7970;max-width:430px;margin-top:20px}.lifestyle-prep-list{border-top:1px solid #d9d8ce}
+.lifestyle-prep-list>p{display:grid;grid-template-columns:35px 1fr;gap:15px;margin:0;padding:16px 0;border-bottom:1px solid #d9d8ce}.lifestyle-prep-list>p>b{font:italic 16px 'Playfair Display',serif;color:#a48649}
+.lifestyle-prep-list>p span{display:flex;flex-direction:column;gap:5px}.lifestyle-prep-list strong{font:500 17px 'Playfair Display',serif}.lifestyle-prep-list small{font-size:11px;line-height:1.7;color:#6b7970}
+.lifestyle-principles{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;padding-top:95px;padding-bottom:100px}.lifestyle-principle-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.lifestyle-principle-grid p{margin:0;background:#f1f0e9;padding:20px;display:flex;flex-direction:column;gap:8px}.lifestyle-principle-grid b{font:500 17px 'Playfair Display',serif;color:#173e30}.lifestyle-principle-grid span{font-size:11px;line-height:1.8;color:#6b7970}
+.lifestyle-final-cta{background:#174b35;color:white;padding:65px 0}.lifestyle-final-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.lifestyle-final-inner .vl-eyebrow{color:#d8c28a}.lifestyle-final-inner h2{font:500 clamp(27px,3.6vw,42px)/1.2 'Playfair Display',serif;color:#fff;margin:13px 0}.lifestyle-final-inner p{font-size:12px;color:#d0ddd3}
+@media(max-width:850px){.lifestyle-hero-grid{gap:30px}.lifestyle-prep-grid{gap:35px}.lifestyle-principles{gap:30px}.lifestyle-category-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.lifestyle-home-callout{padding:48px 0}.lifestyle-home-inner,.lifestyle-final-inner{align-items:flex-start;flex-direction:column;gap:22px}.lifestyle-hero{padding:55px 0}.lifestyle-hero-grid{grid-template-columns:1fr;gap:30px}.lifestyle-hero h1{font-size:46px}.lifestyle-hero-art{min-height:290px}.lifestyle-intro{display:block;padding-top:65px;padding-bottom:70px}.lifestyle-intro>.vl-eyebrow{display:block;margin-bottom:20px}.lifestyle-categories,.lifestyle-preparation{padding:65px 0}.lifestyle-section-heading{display:block;margin-bottom:28px}.lifestyle-section-heading>p{margin-top:15px}.lifestyle-category-grid{grid-template-columns:1fr}.lifestyle-category{min-height:0}.lifestyle-roadmap{padding-top:68px;padding-bottom:70px}.lifestyle-funding-strip{grid-template-columns:1fr}.lifestyle-funding-strip>div{border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}.lifestyle-year-top{flex-direction:column}.lifestyle-year-funding{width:100%}.lifestyle-quarter-grid{grid-template-columns:1fr}.lifestyle-prep-grid,.lifestyle-principles{grid-template-columns:1fr;gap:28px}.lifestyle-principle-grid{grid-template-columns:1fr}.lifestyle-final-cta{padding:50px 0}}
