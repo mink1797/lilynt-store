@@ -552,3 +552,42 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .lifestyle-final-cta{background:linear-gradient(110deg,#0a2d20,#174b35);border-top:2px solid #b8954b}
 @media(max-width:850px){.lifestyle-digital-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.lifestyle-digital{padding:65px 0}.lifestyle-digital-grid{grid-template-columns:1fr}.lifestyle-digital-grid article{min-height:0}.lifestyle-year-filter button{flex:1}}
+
+
+/* Motif-inspired editorial commerce header and storefront */
+.motif-header{position:sticky;top:0;z-index:50;background:#fffdf8;box-shadow:0 4px 24px rgba(12,42,29,.045)}
+.motif-announcement{min-height:31px;display:flex;align-items:center;justify-content:space-between;padding:6px max(calc((100vw - 1180px)/2),24px);font-size:8px;letter-spacing:1.35px;font-weight:700}
+.motif-announcement a{display:flex;align-items:center;gap:5px;color:#e4d4a9;text-decoration:none}
+.motif-header-main{min-height:83px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:25px}
+.motif-header .brand{grid-column:1;grid-row:1;justify-self:start}
+.motif-nav{grid-column:2;grid-row:1;display:flex;align-items:center;gap:clamp(13px,2vw,29px)}
+.motif-nav a{font-size:9px;font-weight:700;letter-spacing:1px;color:#173e30;white-space:nowrap}
+.motif-actions{grid-column:3;grid-row:1;justify-self:end;display:flex;align-items:center;gap:17px}
+.motif-actions .header-cta{font-size:9px;letter-spacing:1px;padding:12px 17px}
+.motif-category-bar{border-top:1px solid #eee9dc;border-bottom:1px solid #e5dfd0;background:#faf8f1}
+.motif-category-bar .wrap{display:flex;justify-content:center;align-items:center;gap:clamp(20px,3vw,45px);min-height:38px;overflow-x:auto}
+.motif-category-bar a{white-space:nowrap;text-decoration:none;color:#5e6b60;font-size:8px;letter-spacing:1.25px;font-weight:700}
+.motif-category-bar a:hover{color:#a17a30}
+.motif-storefront-hero{padding:42px 0 48px;background:#f6f3e9}
+.motif-storefront-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+.motif-storefront-copy{padding:25px 0 20px}
+.motif-storefront-copy h1{font:500 clamp(50px,6vw,78px)/1.02 'Playfair Display',serif;letter-spacing:-2.3px;color:#173e30;margin:23px 0}
+.motif-storefront-copy h1 em{color:#a48649;font-weight:500}
+.motif-storefront-copy>p{max-width:470px;font-size:13px;line-height:2;color:#68766d}
+.motif-hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:28px}
+.motif-text-link{display:flex;align-items:center;gap:8px;border:0;background:none;color:#174b35;font-size:10px;font-weight:700;cursor:pointer}
+.motif-hero-foot{display:flex;gap:22px;flex-wrap:wrap;margin-top:55px;padding-top:16px;border-top:1px solid #d9d1bd;color:#8a7951;font-size:8px;letter-spacing:1.2px;font-weight:700}
+.motif-storefront-visual{height:490px;position:relative;overflow:hidden;background:#d9d5c8}
+.motif-storefront-visual>img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block;filter:saturate(.82)}
+.motif-visual-caption{position:absolute;left:0;bottom:0;padding:32px 38px;width:100%;background:linear-gradient(0deg,rgba(7,35,24,.83),transparent);color:#fff}
+.motif-visual-caption small{display:block;color:#e3cd91;font-size:8px;letter-spacing:2px;margin-bottom:13px}
+.motif-visual-caption strong{display:block;font:500 clamp(27px,3vw,42px)/1.08 'Playfair Display',serif;letter-spacing:.2px}
+.motif-visual-caption span{display:block;font-size:8px;letter-spacing:1.6px;margin-top:14px;color:#e7e2d4}
+.motif-roundel{position:absolute;right:22px;top:22px;width:88px;height:88px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f6f0df;border:1px solid #b8954b;color:#174b35;font:italic 18px 'Playfair Display',serif;box-shadow:0 8px 25px rgba(0,0,0,.12)}
+.motif-roundel span{font:700 6px 'DM Sans',sans-serif;letter-spacing:1px;margin-top:4px}
+.motif-promise-bar{background:#103b2a;color:#e9dfc5;border-bottom:1px solid #b8954b}
+.motif-promise-bar .wrap{min-height:55px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.motif-promise-bar span{font-size:8px;letter-spacing:1.3px;font-weight:600}
+.motif-promise-bar i{font-style:normal;color:#c8aa65;font-size:11px}
+@media(max-width:1000px){.motif-header-main{grid-template-columns:auto 1fr auto;gap:18px}.motif-header .brand{grid-column:2;justify-self:center}.motif-header .mobile-toggle{grid-column:1;grid-row:1;display:block}.motif-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fffdf8;padding:20px 25px;border-top:1px solid #e7e1d4;box-shadow:0 15px 25px rgba(0,0,0,.08);flex-direction:column;align-items:flex-start;gap:18px}.motif-nav.open{display:flex}.motif-actions{grid-column:3}.motif-storefront-grid{gap:30px}.motif-storefront-visual{height:420px}}
+@media(max-width:650px){.motif-announcement{justify-content:center;gap:8px;font-size:7px;padding:7px 10px}.motif-announcement span:nth-child(2),.motif-announcement a{display:none}.motif-header-main{min-height:70px;padding-left:15px;padding-right:15px}.motif-header .brand img{height:43px}.motif-header .brand-copy small{font-size:6px}.motif-actions .header-cta{display:none}.motif-category-bar .wrap{justify-content:flex-start;padding:0 15px;gap:23px}.motif-storefront-hero{padding:28px 0 32px}.motif-storefront-grid{grid-template-columns:1fr;gap:25px}.motif-storefront-copy{padding:12px 0 0}.motif-storefront-copy h1{font-size:48px;margin:17px 0}.motif-storefront-copy>p{font-size:12px}.motif-hero-foot{margin-top:30px}.motif-storefront-visual{height:360px}.motif-visual-caption{padding:24px}.motif-promise-bar .wrap{justify-content:center;padding:13px 15px;gap:9px 13px}.motif-promise-bar span{font-size:7px}.motif-promise-bar i{font-size:8px}}
