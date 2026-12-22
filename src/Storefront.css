@@ -15,3 +15,15 @@
 .sf-cart-foot p{font-size:11px;line-height:1.6;color:#777;margin-top:12px}
 .sf-product-image img{background:#f4f0e9}
 @media(max-width:640px){.sf-preview-notice{font-size:9px;line-height:1.5;padding:9px 12px}}
+
+/* Preview-only catalogue: no sample item may be added to cart or purchased. */
+.sf-product-image{position:relative}
+.sf-unavailable{position:absolute;left:12px;bottom:12px;z-index:3;background:#173e2ceF;color:#fff;padding:8px 11px;font-size:8px;font-weight:700;letter-spacing:1px;border:1px solid #d4b66c}
+.sf-approx{display:inline-block;margin-left:5px;color:#8a8b80;font-size:9px;letter-spacing:.2px}
+.sf-off{display:none!important}
+.sf-quick{display:none!important}
+.sf-add{width:100%;min-height:46px;margin-top:22px;background:#b9b9b2!important;color:#fff!important;border:0!important;cursor:not-allowed!important;opacity:1!important;letter-spacing:.7px;font-size:9px;font-weight:700}
+.sf-add:disabled{opacity:1!important}
+.sf-disclaimer{display:block;margin-top:13px;color:#777d74;font-size:9px;line-height:1.7}
+.sf-cart-foot .sf-checkout-contact{display:none!important}
+.sf-cart-foot>p{line-height:1.7;color:#777d74}
