@@ -218,3 +218,30 @@ create policy "Staff manage contact enquiries" on public.store_contact_enquiries
 insert into public.store_categories (name, slug, department, sort_order)
 values ('Women','women','fashion',1),('Girls','girls','fashion',2),('Kids','kids','fashion',3)
 on conflict (slug) do update set name = excluded.name, department = excluded.department, sort_order = excluded.sort_order;
+
+
+-- Product media bucket: public reads, authorised staff writes only.
+insert into storage.buckets (id, name, public)
+values ('lilynt-product-media', 'lilynt-product-media', true)
+on conflict (id) do update set public = true;
+
+create policy "Public can view LILYNT product media"
+on storage.objects for select
+to anon, authenticated
+using (bucket_id = 'lilynt-product-media');
+
+create policy "Staff can upload LILYNT product media"
+on storage.objects for insert
+to authenticated
+with check (bucket_id = 'lilynt-product-media' and public.store_is_staff());
+
+create policy "Staff can update LILYNT product media"
+on storage.objects for update
+to authenticated
+using (bucket_id = 'lilynt-product-media' and public.store_is_staff())
+with check (bucket_id = 'lilynt-product-media' and public.store_is_staff());
+
+create policy "Staff can delete LILYNT product media"
+on storage.objects for delete
+to authenticated
+using (bucket_id = 'lilynt-product-media' and public.store_is_staff());
