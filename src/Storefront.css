@@ -5,3 +5,13 @@
 
 
 .sf-roadmap{margin-top:42px;padding:32px;background:#f8f6ef;border:1px solid #e3ddcf}.sf-roadmap>small{font-size:9px;letter-spacing:1.6px;color:#9b8045}.sf-roadmap h2{font:500 32px/1.15 'Playfair Display',serif;color:#173e2c;margin:12px 0 24px}.sf-roadmap h2 em{color:#a48647}.sf-roadmap-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sf-roadmap-grid article{background:#efede4;padding:17px;display:flex;flex-direction:column;gap:8px}.sf-roadmap-grid article>b{font-size:8px;letter-spacing:1.2px;color:#9a8048}.sf-roadmap-grid article>strong{font:500 23px 'Playfair Display',serif;color:#173e2c}.sf-roadmap-grid article>span{font-size:9px;color:#6f786f}.sf-roadmap-grid article>p{font-size:10px;line-height:1.7;color:#73796f;margin:0}.sf-roadmap-note{font-size:9px!important;color:#858b82!important;line-height:1.7!important;margin-top:18px!important}@media(max-width:680px){.sf-roadmap{padding:20px 14px}.sf-roadmap h2{font-size:27px}.sf-roadmap-grid{grid-template-columns:1fr 1fr}.sf-roadmap-grid article{padding:13px}.sf-roadmap-grid article>strong{font-size:19px}}
+
+
+/* Commerce foundation additions */
+.sf-preview-notice{background:#f4efe3;color:#5a4726;text-align:center;padding:10px 18px;font-size:11px;letter-spacing:.09em;text-transform:uppercase}
+.sf-coming-soon{padding:38px 16px;text-align:center;color:#6b7169;font-size:14px}
+.sf-checkout-contact{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;background:#174d36;color:#fff;text-decoration:none;font-size:11px;letter-spacing:.1em;font-weight:700}
+.sf-cart-foot .sf-checkout-contact:hover{background:#0f3927}
+.sf-cart-foot p{font-size:11px;line-height:1.6;color:#777;margin-top:12px}
+.sf-product-image img{background:#f4f0e9}
+@media(max-width:640px){.sf-preview-notice{font-size:9px;line-height:1.5;padding:9px 12px}}
