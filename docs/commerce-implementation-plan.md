@@ -11,10 +11,19 @@ Reference experience: Sana Fashion Studio (inspiration for shopping patterns onl
 - Working branch: lilynt-commerce-foundation
 - Current frontend: React 19 + Vite 8
 - Hosting: Vercel project lilynt-store
-- Custom domains already attached to the Vercel project: lilynt.com and www.lilynt.com
+- Custom domains attached to the Vercel project: lilynt.com and www.lilynt.com
 - Dedicated database project identified: LILYNT Fashion Store (Supabase project ref lmtdwtforihrzpgsgnmw)
 
-Do not promote a preview to production or change DNS/domain routing until the replacement has passed acceptance testing and the owner approves launch.
+### Live infrastructure findings (22 December 2026)
+- https://www.lilynt.com currently serves the LILYNT corporate website.
+- lilynt.com redirects to www.lilynt.com.
+- Current Vercel production deployment is READY and was built from branch corporate-restoration-preview (commit bd4f0e398fedfacc0e03274038ad92859ed5e461).
+- The fashion storefront branch has a separate READY preview deployment; it is not production.
+- The commerce-foundation branch has a separate READY preview deployment at https://lilynt-store-12ruuzwxq-lilynt.vercel.app.
+- The Vercel project's existing SUPABASE_URL environment variable points to the LILYNT appointments project, not the dedicated fashion database. Do not reuse that value for commerce.
+- The dedicated LILYNT Fashion Store Supabase project reports ACTIVE_HEALTHY in project metadata, but SQL/table inspection timed out twice. Retry database inspection after the connection issue clears.
+
+Do not promote a preview to production or change DNS/domain routing until the replacement has passed acceptance testing and the owner approves launch. The current corporate website should remain live during development.
 
 ## Current implementation assessment
 The fashion branch contains a polished responsive storefront prototype with homepage, Women/Girls/Kids collections, product cards, search, sorting, size selection, quick view, wishlist state, cart drawer, and informational pages.
@@ -82,7 +91,7 @@ All commerce tables must have explicit ownership/access policies. Admin permissi
 
 ## Rollout sequence
 ### Phase 0 — Infrastructure validation
-Verify Supabase project status, schema, migrations, RLS, Storage policies, Vercel environment-variable names/targets, deployment branch settings, domain ownership and production/preview separation. Current Supabase inspection encountered a hibernation/connection-timeout response; retry after project availability is restored.
+Verify Supabase project status, schema, migrations, RLS, Storage policies, Vercel environment-variable names/targets, deployment branch settings, domain ownership and production/preview separation. Supabase project metadata reports ACTIVE_HEALTHY, but database table inspection timed out twice and remains outstanding.
 
 ### Phase 1 — Commerce foundation
 Create migrations, RLS policies, seed categories, product APIs/data access, environment separation and a safe preview deployment.
